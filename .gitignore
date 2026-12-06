@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated site (built by CI from the Markdown)
+site/
+
+# Go
+*.exe
+*.test
+*.out
+*.prof
+coverage.*
+bin/
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Load-test and profiling output
+k6-results/
+*.pprof
