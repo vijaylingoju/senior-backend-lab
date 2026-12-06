@@ -4,7 +4,7 @@
 !.env.example
 
 # Generated site (built by CI from the Markdown)
-site/
+/site/
 
 # Go
 *.exe
